@@ -1,0 +1,37 @@
+name: Bug report
+description: A Moknah MCP tool failed, returned a wrong result, or a client cannot connect.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please do not paste tokens, API keys or private document text here.
+        Security issues go to security@moknah.io, not to a public issue.
+  - type: dropdown
+    id: client
+    attributes:
+      label: Client
+      options: [Claude, ChatGPT, Claude Code, Codex CLI, Cursor, VS Code, Windsurf, Gemini CLI, mcp-remote, Other]
+    validations:
+      required: true
+  - type: input
+    id: tool
+    attributes:
+      label: Tool
+      description: The tool that failed, if any (for example text_to_speech).
+  - type: input
+    id: error
+    attributes:
+      label: Error code and message
+      description: For example UPGRADE_REQUIRED or INSUFFICIENT_CREDITS, with the message.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what you expected
+    validations:
+      required: true
+  - type: input
+    id: when
+    attributes:
+      label: When (date, time and time zone)
+      description: Helps us find the call in our logs.

@@ -1,0 +1,15 @@
+name: Feature request
+description: Something you want to do from your AI assistant that Moknah's tools cannot do yet.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: What do you want to do?
+      description: Describe the task, not the tool. For example "dub a video into Spanish from Claude".
+    validations:
+      required: true
+  - type: input
+    id: client
+    attributes:
+      label: Which assistant or client

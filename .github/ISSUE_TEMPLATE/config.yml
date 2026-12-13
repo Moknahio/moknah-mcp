@@ -1,1 +1,11 @@
 blank_issues_enabled: false
+contact_links:
+  - name: Moknah support
+    url: mailto:support@moknah.io
+    about: Account, billing and plan questions.
+  - name: Report a security issue
+    url: https://moknah.io/en/trust/#report
+    about: Please report vulnerabilities privately, not in a public issue.
+  - name: Documentation
+    url: https://moknah.io/docs/md/mcp/overview.md
+    about: Connecting, tools, errors and limits.
