@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "moknah": {
+      "type": "http",
+      "url": "https://moknah.io/mcp"
+    }
+  }
+}

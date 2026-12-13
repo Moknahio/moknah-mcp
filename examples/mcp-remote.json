@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "moknah": {
+      "command": "npx",
+      "args": ["-y", "mcp-remote", "https://moknah.io/mcp"]
+    }
+  }
+}
