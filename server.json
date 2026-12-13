@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.moknah/moknah",
+  "title": "Moknah",
+  "description": "Text to speech, audiobooks and AI voices in 130+ languages, run from your AI assistant.",
+  "version": "1.0.1",
+  "websiteUrl": "https://moknah.io/en/ai-mcp-server/",
+  "repository": {
+    "url": "https://github.com/Moknahio/moknah-mcp",
+    "source": "github",
+    "id": "1490457848"
+  },
+  "icons": [
+    {
+      "src": "https://moknah.io/static/assets/img/favicon/android-chrome-512x512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://moknah.io/mcp"
+    }
+  ]
+}
