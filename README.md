@@ -18,7 +18,9 @@
 </p>
 
 <p align="center">
-  <a href="https://mcptry.com/servers/io.moknah/moknah"><img src="https://mcptry.com/badge/io.moknah/moknah" alt="mcptry status and score"></a></p>
+  <a href="https://mcptry.com/servers/io.moknah/moknah"><img src="https://mcptry.com/badge/io.moknah/moknah" alt="mcptry status and score"></a>
+  <a href="https://mcpbeat.com/mcp-servers/moknah/moknah/"><img src="https://mcpbeat.com/badge/moknah/moknah.svg?style=badge&metric=uptime" alt="mcpbeat uptime"></a>
+  <a href="https://glimind.com/server/mcp-registry%2Fio.moknah%2Fmoknah?ref=badge"><img src="https://glimind.com/badge/mcp-registry%2Fio.moknah%2Fmoknah.svg" alt="Glimind MCP server status"></a></p>
 
 <p align="center">
   <a href="https://moknah.io/en/ai-mcp-server/">Website</a> ·
