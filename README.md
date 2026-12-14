@@ -18,6 +18,11 @@
 </p>
 
 <p align="center">
+  <a href="https://mcptry.com/servers/io.moknah/moknah"><img src="https://mcptry.com/badge/io.moknah/moknah" alt="mcptry status and score"></a>
+  <a href="https://lobehub.com/mcp/moknahio-moknah-mcp"><img src="https://lobehub.com/badge/mcp/moknahio-moknah-mcp" alt="LobeHub MCP listing"></a>
+</p>
+
+<p align="center">
   <a href="https://moknah.io/en/ai-mcp-server/">Website</a> ·
   <a href="https://moknah.io/docs/md/mcp/overview.md">Developer docs</a> ·
   <a href="docs/tools.md">All tools</a> ·
