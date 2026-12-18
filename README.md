@@ -120,7 +120,7 @@ Text to speech, voices, cost and documentation work on every plan. Audio Studio 
 | [Prompts and resources](docs/prompts-and-resources.md) | Ready-made prompts and the guides your assistant can read |
 | [Sign-in and authorization](docs/authentication.md) | OAuth flow, scopes, bearer tokens for integrations |
 | [Troubleshooting](docs/troubleshooting.md) | Error codes and what to do |
-| [Agent skill](skills/moknah/SKILL.md) | A `SKILL.md` that teaches an agent how to work with Moknah |
+| [Agent skills](skills/) | 15 `SKILL.md` files: [moknah-guide](skills/moknah-guide/SKILL.md) to start, then one per service (text to speech, API, speech to text, WordPress plugin, voice cloning, voice changer, translation, PDF to Word, dubbing) and five for Audio Studio production. Also published at [moknah.io/.well-known/agent-skills/index.json](https://moknah.io/.well-known/agent-skills/index.json) |
 | [Client examples](examples/) | Config files for each client |
 | [Changelog](CHANGELOG.md) | Versions as published in the MCP Registry |
 
