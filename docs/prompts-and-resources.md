@@ -26,7 +26,10 @@ filled in from the live system when they are read.
 | `moknah://docs/index` | Index of the documentation |
 | `moknah://docs/<slug>` | One document, for example `moknah://docs/api/tts-generate` |
 | `moknah://docs/pricing`, `moknah://docs/limits`, `moknah://docs/errors` | Current pricing, limits and errors |
-| `audio-studio://guide` | Index of the Audio Studio production guides |
+| `audio-studio://guide` | Index of every skill below |
+| `audio-studio://moknah` | The entry skill (`moknah-guide`): which skill or document to use for what |
+| `audio-studio://text-to-speech`, `audio-studio://api`, `audio-studio://speech-to-text`, `audio-studio://wordpress-plugin` | One skill per service |
+| `audio-studio://voice-cloning`, `audio-studio://voice-changer`, `audio-studio://translation`, `audio-studio://pdf-to-word`, `audio-studio://dubbing` | Web-app tools: what an assistant can and cannot do for them |
 | `audio-studio://audiobook-production` | End-to-end document to audiobook workflow |
 | `audio-studio://text-preparation` | Cleaning and segmenting text before narration |
 | `audio-studio://voice-settings` | Choosing and tuning voices |
